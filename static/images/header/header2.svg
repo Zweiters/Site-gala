@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1920"
+    zoomAndPan="magnify" viewBox="0 0 1440 959.999988" height="1280"
+    preserveAspectRatio="xMidYMid meet" version="1.0">
+    <defs>
+        <g />
+    </defs>
+    <g fill="#ffffff" fill-opacity="1">
+        <g transform="translate(453.911187, 852.401099)">
+            <g>
+                <path
+                    d="M 516.109375 -179.234375 L 80.015625 16.796875 L 56.015625 16.796875 L 56.015625 -681.734375 L 80.015625 -681.734375 L 492.90625 -480.90625 L 289.65625 -347.28125 Z M 323.265625 -462.5 L 160.03125 -540.90625 L 160.03125 -364.078125 Z M 342.46875 -202.4375 L 160.03125 -330.46875 L 160.03125 -122.421875 Z M 342.46875 -202.4375 " />
+            </g>
+        </g>
+    </g>
+</svg>

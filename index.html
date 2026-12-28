@@ -1,0 +1,916 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Gala 2027</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Chewy&family=Reggae+One&family=Yeseva+One&display=swap" rel="stylesheet">
+
+    <link href="static/css/main_v27_1.css" rel="stylesheet">
+    <!-- L'année prochaine (2024-2025), changer "main_v24.css" en "main_v25.css", sinon problème de cache -->
+    <!-- Qu'est-ce que le problème de cache : certains browsers téléchargent en cache le CSS des sites
+    web visités pour un accès plus rapide ultérieurement. Cependant, lorsqu'on modifie le CSS et on push,
+    on remarque que ces modifs apparaissent pas (ou partiellement) à cause de l'ancien CSS qui était cached.
+    
+    Solution impossible : forcer tout lmonde a 'clear cache' dans son navigateur
+    Solution bricolée : modifie le nom du fichier CSS pour forcer son nouveau téléchargement dans 
+    le navigateur des gens. 
+    
+    Si vous savez comment résoudre ce problème de manière plus propre, merci de le faire. 
+    Sinon, modifiez le nom du fichier comme suit : main_v(incrementer ce chiffre par année)_(incrementer ce chiffre par modifs au CSS) 
+    ex : main_v24_2 correspond à la 2e modif du gala 2024.
+    ex : main_v37_11 correspond à la 11e modif du gala 2037
+
+    Très bon Gala à vous :)
+    Romain MRAD, Prez Gala 2024 -->
+
+    <meta content="width=device-width" name="viewport" />
+
+    <!-- TODO: Change to backgroundColorAlt color from CSS -->
+    <meta content="#F2C10F" name="theme-color">
+    <meta content="#F2C10F" name="msapplication-navbutton-color">
+    <meta content="#F2C10F" name="apple-mobile-web-app-status-bar-style">
+
+    <meta content="Nathan CRINCKET" name="author">
+
+    <link href="static/images/2027/logo.ico" rel="icon" />
+</head>
+
+<body>
+
+    <div class="container">
+
+
+        <section class="landing" id="sectionLanding">
+
+            <img src="static/images/2027/logo.png">
+
+
+        <div class=" heading">
+            <h1>GALA EDITION 2027</h1>
+            <h1 class="style-titre">Dolce Gala</h1>
+            <h5>Samedi 3 Avril 2027 à Lille Grand Palais</h5>
+    </div>
+
+    </section>
+
+    <header id="header">
+
+        <div class="navContainer">
+
+            <div class="navBackground">
+            </div>
+
+
+            <div class="navElement" data-target-id="sectionProgram" onClick="changeSection(this)">
+                <div class="top"></div>
+                <div class="bg">
+                    <span></span>
+                    <svg class="normal" preserveAspectRatio="xMidYMid meet" xmlns="http://www.w3.org/2000/svg">
+                        <image href="./static/images/2027/icon/nav/1.png" width="90%" height="90%" />
+                    </svg>
+                    <svg class="small" preserveAspectRatio="xMidYMid meet" xmlns="http://www.w3.org/2000/svg">
+                        <image href="./static/images/2027/icon/nav/1.png" width="90%" height="90%" />
+                    </svg>
+                    <span></span>
+                </div>
+                <div class="bottom">
+                    <h6>Programme</h6>
+                </div>
+            </div>
+
+
+            <div class="navElement" data-target-id="sectionInformations" onClick="changeSection(this)">
+                <div class="top"></div>
+                <div class="bg">
+                    <span></span>
+                    <svg class="normal" preserveAspectRatio="xMidYMid meet" xmlns="http://www.w3.org/2000/svg">
+                        <image href="./static/images/2027/icon/nav/2.png" width="90%" height="90%" />
+                    </svg>
+                    <svg class="small" preserveAspectRatio="xMidYMid meet" xmlns="http://www.w3.org/2000/svg">
+                        <image href="./static/images/2027/icon/nav/2.png" width="90%" height="90%" />
+                    </svg>
+                    <span></span>
+                </div>
+                <div class="bottom">
+                    <h6>Billetterie</h6>
+                </div>
+            </div>
+
+            <div class="navElement" data-target-id="sectionLogistique" onClick="changeSection(this)">
+
+                <div class="top"></div>
+
+                <div class="bg">
+                    <span></span>
+                    <svg class="normal" preserveAspectRatio="xMidYMid meet" xmlns="http://www.w3.org/2000/svg">
+                        <image href="./static/images/2027/icon/nav/3.png" width="90%" height="90%" />
+                    </svg>
+                    <svg class="small" preserveAspectRatio="xMidYMid meet" xmlns="http://www.w3.org/2000/svg">
+                        <image href="./static/images/2027/icon/nav/3.png" width="90%" height="90%" />
+                    </svg>
+                    <span></span>
+                </div>
+
+                <div class="bottom">
+                    <h6>Transport</h6>
+                </div>
+            </div>
+
+            <div class="navElement" data-target-id="sectionSponsors" onClick="changeSection(this)">
+
+                <div class="top"></div>
+
+                <div class="bg">
+
+                    <span></span>
+                    <svg class="normal" preserveAspectRatio="xMidYMid meet" xmlns="http://www.w3.org/2000/svg">
+                        <image href="./static/images/2027/icon/nav/4.png" width="90%" height="90%" />
+                    </svg>
+                    <svg class="small" preserveAspectRatio="xMidYMid meet" xmlns="http://www.w3.org/2000/svg">
+                        <image href="./static/images/2027/icon/nav/4.png" width="90%" height="90%" />
+                    </svg>
+                    <span></span>
+                </div>
+
+                <div class="bottom">
+                    <h6>Partenaires</h6>
+                </div>
+            </div>
+
+            <div class="navElement" data-target-id="sectionTeam" onClick="changeSection(this)">
+
+                <div class="top"></div>
+
+                <div class="bg">
+
+                    <span></span>
+                    <svg class="normal" preserveAspectRatio="xMidYMid meet" xmlns="http://www.w3.org/2000/svg">
+                        <image href="./static/images/2027/icon/nav/1.png" width="90%" height="90%" />
+                    </svg>
+                    <svg class="small" preserveAspectRatio="xMidYMid meet" xmlns="http://www.w3.org/2000/svg">
+                        <image href="./static/images/2027/icon/nav/1.png" width="90%" height="90%" />
+                    </svg>
+                    <span></span>
+                </div>
+
+                <div class="bottom">
+                    <h6>Equipe</h6>
+                </div>
+            </div> 
+
+        </div>
+
+    </header>
+
+    <section class="program" id="sectionProgram">
+
+        <h1>Programme</h1>
+
+
+        <div class="programContainer">
+
+            <div class="parts" id="partsList">
+
+                <div class="part active" data-linked-element="0">
+
+                    <img src="static/images/2027/icon/programme/1.png" />
+
+                    <div class="infos">
+                        <h5>Cocktail dînatoire</h5>
+
+                        <hr />
+
+                        <p>20h30 - 23h</p>
+                    </div>
+                </div>
+
+
+                <div class="part" data-linked-element="1">
+
+                    <img src="static/images/2027/icon/programme/2.png" />
+
+                    <div class="infos">
+                        <h5>Animations</h5>
+
+                        <hr />
+
+                        <p>20h30 - 23h</p>
+                    </div>
+
+                </div>
+
+                <div class="part" data-linked-element="2">
+
+                    <img src="static/images/2027/icon/programme/3.png" />
+
+                    <div class="infos">
+                        <h5>Soirée</h5>
+
+                        <hr />
+
+                        <p>23h - 04h</p>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="programContent active programBlock" data-linked-element="0">
+
+
+                <div>
+
+                    <h4>Cocktail dînatoire</h4>
+
+                    <p>
+                        Le Gala 2027 d’IMT Nord Europe vous convie à un cocktail dinatoire à l'ambiance italienne. Entre spritz et spécialités italiennes, préparez-vous à une expérience culinaire raffinée.
+                        <br/><br/>
+                        Vous découvrirez une sélection de bouchées végétales et exotiques, des canapés aux saveurs sauvages, des verrines aux parfums tropicaux et des brochettes inspirées des terres lointaines. 
+                        <br/><br/>
+                        Pour les amateurs de douceurs, des mignardises aux accents fruités et floraux viendront compléter ce périple gustatif.
+                        <br/><br/>
+                        Un bar aux élixirs rafraîchissants et aux bulles envoûtantes accompagnera cette immersion gourmande, avec une sélection de champagnes et de cocktails inspirés de la nature.
+                        <br/><br/>
+                        Nous espérons que cette parenthèse dans la jungle vous émerveillera et que vous vivrez un moment inoubliable lors de ce cocktail dinatoire.
+                    </p>
+                </div>
+
+                <img src="static/images/content/cocktail.webp" />
+            </div>
+
+            <div class="programContent programBlock" data-linked-element="1">
+
+                <div>
+                    <h4>Animations</h4>
+                    <p>
+                       Venez vivre un spectacle vibrant et rétro avec le Gala IMT Nord Europe 2027 !
+                        <br><br>
+                        Au programme : musiciens, chanteurs, danseurs et bien d’autres talents prêts à vous entraîner au cœur d’une jungle foisonnante, entre rythmes et atmosphères envoûtantes.
+                        <br>
+                        La soirée mettra en lumière les artistes de l’école ainsi que des professionnels, réunis pour vous offrir des performances puissantes. Vous serez plongés dans un format original, dynamique et mouvant, où les sons tropicaux et les jeux de lumière végétaux vous feront voyager à travers les mystères de la nature.
+                        <br><br>
+                        Préparez-vous à une immersion sensorielle dans une forêt vivante, à la rencontre de cultures oubliées, de créatures fascinantes et de légendes ancestrales... Une expédition artistique à ne pas manquer !
+                    </p>
+                </div>
+
+                <img src="static/images/content/cocktail.webp" />
+            </div>
+            <div class="programContent" data-linked-element="2">
+                <h4>Soirée</h4>
+                <p> Le planning de la soirée sera affiché prochainement !</p>
+                
+
+                <div class="programLine">
+
+                    <div class="lineElement">
+
+                        <h6>??:?? - ??:??</h6>
+                        <hr />
+                        <p>Coming soon</p>
+
+                    </div>
+
+                    <div class="lineElement">
+
+                        <h6>??:?? - ??:??</h6>
+                        <hr />
+                        <p>Coming soon</p>
+
+                    </div>
+
+                    <div class="lineElement">
+
+                        <h6>01:00 - 02:00</h6>
+                        <hr />
+                        <p>Noam Claeys</p>
+
+                    </div>  
+
+                </div>
+
+                <div class="programLine">
+
+                    <div class="lineElement large">
+
+                        <h6>??:?? - ??:??</h6>
+                        <hr />
+                        <p>Coming soon</p>
+
+                    </div>
+
+                    <div class="lineElement">
+
+                        <h6>??:?? - ??:??</h6>
+                        <hr />
+                        <p>Coming soon</p>
+
+                    </div>
+
+                </div>
+            
+            </div>
+            
+        </div>
+    </section>
+
+
+    <section class="informations" id="sectionInformations">
+
+        <h1>Informations et Billetterie</h1>
+
+
+        <div class="cardsView">
+
+            <div class="infosCard">
+
+
+                <div class="infos">
+                    <h5>Informations</h5>
+                    <hr />
+                </div>
+
+                <div class="columns">
+
+
+                    <img src="static/images/content/lille-grand-palais.jpg" />
+
+                    <p><strong>Lille Grand Palais</strong>
+                        <br><br>
+                        1 Bd des Cités Unies<br>
+                        59800 Lille<br>
+
+                        <br>Dress code : Tenue élégante, habillée
+                        <br><br>
+                        <strong>Samedi 3 Avril 2027 à 20h30</strong>
+                    </p>
+
+
+                </div>
+            </div>
+
+            <div class="prices">
+
+                <div class="priceCard soldout">
+
+                    <div class="heading">
+
+                        <!-- <img class="soldout" src="static/images/background/soldout.png"/>  -->
+
+                        <h4 style="color: white;">Cocktail et soirée</h4>
+                    </div>
+
+
+                    <div class="body">
+
+                        <div class="desc">
+                            <h5>70 €</h5>
+                            <hr />
+                            <p>Réductions :
+                            <ul>
+                                <li>Étudiants : - 30€</li>
+                            </ul> 
+                            <br />A partir de 20h30<br /></p> 
+                            <!-- <p>Réduc étudiante : - 30€
+
+                            <br /><br />Flash Sale : - 10€
+                            
+                            <br /><br /><br />A partir de 20h30<br /></p> -->
+                        </div>
+
+                        <a href="#">Ouverture billeterie 21/01</a>
+
+                    </div>
+
+                </div>
+
+                <div class="priceCard">
+
+                    <div class="heading">
+                        <h4 style="color: white;">Soirée</h4>
+                    </div>
+
+                    <div class="body">
+
+                        <div class="desc">
+                            <h5>30 €</h5>
+                            <hr />
+                            <p><br />A partir de 23h00<br /><br /></p>
+                        </div>
+
+                        <a href="#">Ouverture billeterie 21/01</a>
+                    </div>
+                </div>
+            </div>
+
+
+
+        </div>
+
+
+
+    </section>
+
+    <section class="informations" id="sectionLogistique">
+        <h1>Transport</h1>
+        <h2> Les transports ne sont pas encore disponibles, ils apparaîtront prochainement. </h2>
+        <!--
+        <div class="transportsView">
+            
+            
+            <div class="priceCard transportCard priceCard--fond">
+            </div>
+            
+            <div class="priceCard transportCard">
+
+                <div class="heading">
+
+                    <div class="location">
+
+                        <img src="static/images/icon/location-v24.svg" />
+                        <a href="https://www.google.com/maps/search/reeflex%20r%C3%A9sidence" target="_blank"
+                            style="color: #FFF; text-decoration: none;">Résidence Reeflex</a>
+                    </div>
+                </div>
+
+
+                <div class="body">
+
+                    <div class="desc">
+                        <h5>Villeneuve-d'Ascq</h5>
+                        <hr />
+                        
+                        <p>Horaire aller :
+                        <ul>
+                            <li>Aucun</li>
+
+                        </ul>Horaire retour :
+                        <ul>
+                            <li>3h15</li>
+                        </ul>
+                        </p>
+                    </div>
+
+                     <a href="#"
+                        target="_blank">Coming Soon</a>
+                </div>
+            </div>
+            <div class="priceCard transportCard ">
+
+                <div class="heading">
+
+                    <div class="location">
+
+                        <img src="static/images/icon/location-v24.svg" />
+                        <a href="https://www.google.com/maps/search/r%C3%A9sidence%20lavoisier%20douai" target="_blank"
+                            style="color: #FFF; text-decoration: none;">Résidence Lavoisier</a>
+                    </div>
+                </div>
+
+
+                <div class="body">
+
+                    <div class="desc">
+                        <h5>Douai</h5>
+                        <hr />
+                        <p>Horaires aller :</p>
+                        <ul>
+                            <li>19h00 </li>
+                            <li>22h00 </li>
+                        </ul>
+                        Horaires retour :
+                        <ul>
+                            <li>1h30</li>
+                            <li>3h15</li>
+                            <li>4h30</li>
+                        </ul>
+                        </p> 
+                    </div>
+
+                    <a href="#"
+                        target="_blank">Coming Soon</a>
+                </div>
+
+            </div>
+
+            
+            
+            <div class="priceCard transportCard">
+                
+                
+                <div class="heading">
+                    
+                    <div class="location">
+                        
+                        <img src="static/images/icon/location-v24.svg" />
+                        <a href="https://maps.app.goo.gl/AYc5pmAr4HNNbd6E9" target="_blank"
+                        style="color: #FFF; text-decoration: none;">Inghenia Valenciennes</a>
+                    </div>
+                </div>
+                
+                
+                <div class="body">
+                    
+                    <div class="desc">
+                        <h5>Valenciennes</h5>
+                        <hr />
+                        <p>Horaire aller :
+                            <ul>
+                                <li>20h00</li>
+                                
+                            </ul>Horaire retour :
+                            <ul>
+                                <li>3h00</li>
+                            </ul>
+                        </p> 
+                    </div>
+                    
+                     <a href="#"
+                        target="_blank">Coming Soon</a>
+                </div>
+            </div>
+            
+            <div class="priceCard transportCard priceCard--fond">
+            </div>
+            
+
+        </div>
+
+
+
+
+    -->
+    </section>  
+
+    <section class="sponsors" id="sectionSponsors">
+
+        <h1>Partenaires</h1>
+
+
+        <div class="sponsorsList">
+            <div class="sponsor">
+
+                <div class="logo">
+                    <img src="static/images/sponsors/2.webp" />
+                </div>
+                <div class="leftPart">
+
+
+                    <h5>EDF</h5>
+                    <hr />
+                    <p>
+                        Premier producteur et le premier fournisseur d'électricité en France et en Europe, leur implication dans la transition écologique les place comme un moteur important du monde de demain.
+                    </p>
+
+                    <a href="https://www.edf.fr/groupe-edf" target="_blank">Lien vers le site internet</a>
+                </div>
+            </div> 
+            <!--
+            <div class="sponsor">
+
+                <div class="logo">
+                    <img src="static/images/sponsors/atrium.png" />
+                </div>
+                <div class="leftPart">
+
+
+                    <h5>A.Trium</h5>
+                    <hr />
+                    <p>
+                        Cabinet d'architectes fondé en 1990 à Douai et partenaire de l'école sur de nombreux projets .
+                        <br><br>
+                    </p>
+
+                    <a href="https://www.atrium-archi.com" target="_blank">Lien vers le site internet</a>
+                </div>
+            </div> 
+            -->
+            <div class="sponsor">
+
+                <div class="logo">
+                    <img src="static/images/sponsors/alumni.png" />
+                </div>
+                <div class="leftPart">
+
+
+                    <h5>Alumnis IMT NE</h5>
+                    <hr />
+                    <p>
+                        Alumnis IMT Nord Europe est tout simplement l’association des diplômés de l’école. Elle regroupe actuellement plus de 15 000 membres.
+                        Cette année, les alumnis nous font l’honneur de nous accompagner lors de ce Gala, qui symbolise pour les diplômés le passage du monde étudiant à celui professionnel.
+                        Merci à eux !
+                        <br><br>
+                    </p>
+
+                    <a href="https://www.imt-nord-europe.org" target="_blank">Lien vers le site internet</a>
+                </div>
+            </div> 
+            <div class="sponsor">
+
+                <div class="logo">
+                    <img src="static/images/sponsors/7.webp" />
+                </div>
+                <div class="leftPart">
+
+                    <h5>Anacours</h5>
+                    <hr />
+                    <p>
+                        Spécialiste du soutien scolaire, Anacours compte désormais plus de 14 000 élèves chaque année et les accompagne avec un soutien scolaire individualisé
+                        <br><br>
+                    </p>
+
+                    <a href="https://www.anacours.com/soutien-scolaire-a-arras-62000/" target="_blank">Lien vers le site
+                        internet</a>
+                </div>
+            </div>
+            <!--
+            </div>
+            <div class="sponsor">
+
+                <div class="logo">
+                    <img src="static/images/sponsors/nfc.png" />
+                </div>
+                <div class="leftPart">
+
+
+                    <h5>Nord France Couverture</h5>
+                    <hr />
+                    <p>
+                        NCF est une entreprise spécialisée dans la couverture, l’étanchéité et le bardage qui s’est implantée dans le nord de la France. Cette entreprise familiale créée en 2004 a travaillé sur plus de 1000 chantiers depuis sa création et est toujours en pleine croissance. Nous sommes fiers de les compter parmi les sponsors de cet événement.
+                        <br><br>
+                    </p>
+
+                    <a href="https://nordfrancecouverture.fr/" target="_blank">Lien vers le site internet</a>
+                </div>
+            </div> 
+        
+            <div class="sponsor">
+
+                <div class="logo">
+                    <img src="static/images/sponsors/devred.png" />
+                </div>
+                <div class="leftPart">
+
+
+                    <h5>Devred Electricité</h5>
+                    <hr />
+                    <p>
+                        Fondée en 1988, Devred Electricité s’est imposée comme acteur régional dans le domaine de l’électricité. Son activité couvre tous les Hauts de France. Devred Electricité travaille pour de nombreux clients tels que des professionnels, des collectivités, des grandes surfaces ou encore des particuliers. Nous les remercions de soutenir le GALA
+                        <br><br>
+                    </p>
+
+                    <a href="https://www.devred-electricite.fr" target="_blank">Lien vers le site internet</a>
+                </div>
+            </div> 
+            
+            <div class="sponsor">
+
+                <div class="logo">
+                    <img src="static/images/sponsors/4.webp" />
+                </div>
+                <div class="leftPart">
+
+
+                    <h5>MROD</h5>
+                    <hr />
+                    <p>
+                        <br><br>
+                        MROD est une société de conseil en ingénierie qui accompagne les entreprises des secteurs du transport terrestre, aérien et du retail pour optimiser leurs performances industrielles. Elle intervient sur des projets de maintenance, d’amélioration des processus et de digitalisation. Impliquée dans la Recherche et Technologie (R&T), MROD renforce les liens entre l’industrie et le monde académique.
+                        <br><br>
+                    </p>
+                    <a href="https://www.mrod.fr/entreprise-mrod " target="_blank">Lien vers le site internet</a>
+                </div>
+
+
+            </div> -->
+            
+            
+            <!-- <div class="sponsor">
+
+                <div class="logo">
+                    <img src="static/images/sponsors/0.webp" />
+                </div>
+                <div class="leftPart">
+
+
+                    <h5>Vinci</h5>
+                    <hr />
+                    <p>
+                        VINCI est un leader mondial des concessions, de l'énergie et de la construction,
+                        présent dans plus de 120 pays. Son ambition, face à l'urgence environnementale,
+                        est d'accélérer la transformation du cadre de vie,
+                        des infrastructures et de la mobilité.
+                        Elle est aussi de contribuer au progrès social en agissant en entreprise humaniste,
+                        inclusive et solidaire.
+                    </p>
+
+                    <a href="https://www.vinci.com/" target="_blank">Lien vers le site internet</a>
+                </div>
+            </div>
+
+
+            
+            
+            
+            -->
+            <div class="sponsor">
+
+                <div class="logo">
+                    <img src="static/images/sponsors/3.webp" />
+                </div>
+                <div class="leftPart">
+                    <h5>Ergoconcept</h5>
+                    <hr />
+                    <p>
+                        Bureau d'études d'aménagement intérieur d'espaces tertiaires situé près de Valenciennes, l’équipe
+                        d'architectes d'intérieur intervient dans les locaux d’entreprises, les écoles et tout autre
+                        bâtiment recevant du public.
+                        <br><br>
+                    </p>
+
+                    <a href="https://www.ergoconcept.fr/" target="_blank">Lien vers le site internet</a>
+                </div>
+
+
+            </div>
+            <!--
+            <div class="sponsor">
+                
+                <div class="logo">
+                    <img src="static/images/sponsors/5.webp" />
+                </div>
+                <div class="leftPart">
+
+
+                    <h5>Sumeria</h5>
+                    <hr />
+                    <p>
+                        <br><br>
+                        Sumeria est une application bancaire mobile conçue pour simplifier la gestion de l'argent des utilisateurs. Elle propose des comptes courants gratuits, rémunérés à 4 % d'intérêt, ainsi que des outils pour suivre ses dépenses et épargner pour des projets. L’application garantit aussi une sécurité renforcée pour protéger les informations financières​.
+                        <br><br>
+                    </p>
+
+                    <a href="https://www.lydia-app.com/" target="_blank">Lien vers le site internet</a>
+
+                </div>
+
+
+            </div> 
+
+            -->
+
+            
+
+            <div class="sponsor">
+
+                <div class="logo">
+                    <img src="static/images/sponsors/11.webp" />
+                </div>
+                <div class="leftPart">
+
+                    <h5>Champagne Drémont-Watelet</h5>
+                    <hr />
+                    <p>
+                        Située sur la Côte des Blancs au sud d'Epernay, Champagne Drémont-Watelet est 
+                        une maison de champagne familiale depuis cinq générations. 
+                        Pour cette édition 2025 du Gala, elle nous propose son champagne grand cru, 
+                        un blanc de blancs 100% Chardonnay qui se mariera parfaitement avec les 
+                        mets proposés.
+                        <br><br>
+                    </p>
+
+                    <a href="https://www.champagnedremontwatelet.fr/" target="_blank">Lien vers le site
+                        internet</a>
+
+                </div> 
+
+            </div>
+            <!--
+
+            </div>
+            <div class="sponsor">
+
+                <div class="logo">
+                    <img src="static/images/sponsors/label-peinture.png" />
+                </div>
+                <div class="leftPart">
+
+                    <h5>Label Peinture</h5>
+                    <hr />
+                    <p>
+                        <br><br>
+                        Label Peinture, fondée en 2012, est une entreprise spécialisée dans la distribution de peintures pour le bâtiment, la décoration et l'industrie, ainsi que de papiers peints, revêtements de sol et mur, faux plafonds, matériel et outillage. Elle compte trois agences en Île-de-France : Paris 5ᵉ, Aubervilliers et Saint-Maur-des-Fossés.
+                        <br><br>
+                    </p>
+
+                    <a href="https://www.labelpeinture.fr" target="_blank">Lien vers le site
+                        internet</a>
+
+                </div> 
+
+
+            </div>
+            <div class="sponsor">
+
+                <div class="logo">
+                    <img src="static/images/sponsors/logo-boa.webp" />
+                </div>
+                <div class="leftPart">
+
+                    <h5>BOA Mobilier</h5>
+                    <hr />
+                    <p>
+                        <br><br>
+                        BOA Mobilier, avec plus de 15 ans d'expérience, est spécialisée dans l'aménagement d'espaces professionnels. Elle propose une gamme complète de services, de l'étude de faisabilité à la livraison clé en main, en passant par la conception sur mesure et l'installation de mobilier de bureau ergonomique et design.
+                        <br><br>
+                    </p>
+
+                    <a href="https://www.boa-mobilier.fr" target="_blank">Lien vers le site
+                        internet</a>
+
+                </div> 
+
+
+            </div> -->
+
+        </div>
+    
+        <a href="static/images/2027/Plaquette Sponsoring Gala 2027 IMT Nord-Europe_.pdf" target="_blank"><h2>Devenir partenaire Gala IMT Nord Europe</h2></a>
+
+    </section>
+
+
+    <section class="team" id="sectionTeam">
+
+
+        <h1>L'équipe</h1>
+
+        <img src="static/images/2027/orga_provi.png" style="border: 5px solid white; border-radius: 10px;" />
+
+
+    </section> 
+    
+    </div>
+
+
+    <footer>
+
+        <div class="leftPart">
+
+            <img src="static/images/2027/logo.png" />
+
+            <div class="social">
+
+                <h2>Suivez-nous sur les réseaux sociaux !</h2>
+
+
+                <div class="socialList">
+
+                    <a alt="Lien vers le compte Instagram " href="https://www.instagram.com/gala_imtnordeurope/"
+                        target="_blank">
+                        <img alt="Compte Instagram" src="static/images/2027/icon/social/insta.png" />
+                    </a>
+
+                    <a alt="Lien vers le Linkedin " href="https://fr.linkedin.com/company/gala-imt-nord-europe"
+                        target="_blank">
+                        <img alt="Compte Linkedin" src="static/images/2027/icon/social/linkedin.png" />
+                    </a>
+                    
+                    <a alt="Envoyer un mail" href="mailto:gala@etu.imt-nord-europe.fr"
+                        target="_blank">
+                        <img alt="mail" src="static/images/2027/icon/social/mail.png" />
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <div class="rightPart">
+
+            <h2>L'association Gala 2027</h2>
+
+            <p>IMT Nord Europe<br />
+                <br />
+                Rendez-vous le 3 avril 2027<br />
+                à Lille Grand Palais !
+                <br /><br />
+                Contact : <a href="mailto:gala@etu.imt-nord-europe.fr"
+                    style="color: gray;">gala@etu.imt-nord-europe.fr</a>
+            </p>
+
+        </div>
+
+
+    </footer>
+
+    <script src="static/js/main.js?v=d45d5"></script>
+
+</body>
+
+</html>

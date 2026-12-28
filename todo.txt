@@ -1,0 +1,9 @@
+- Change section descriptions DONE
+- Add Sponsor logos and descriptions DONE
+
+- Change landing page background image DONE
+- Change color scheme (in main.css) and theme colors (in index.html) DONE
+- Change header images DONE
+- Change ticket prices DONE
+- Change footer colors DONE
+- Change socials colors DONE
